@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Team – Resumes</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Fixed navigation bar -->
+  <nav class="navbar navbar-expand-md navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Our Team</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume1.html">Person 1</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume2.html">Person 2</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Home: summary with links to the two resumes -->
+  <header class="hero">
+    <div class="container text-center">
+      <h1 class="display-4 mb-3">Welcome to our resumes</h1>
+      <p class="lead mb-5">We are two students of the 42 Discovery Piscine. Pick a profile to learn more about us.</p>
+
+      <div class="row justify-content-center g-4">
+        <div class="col-sm-8 col-md-5 col-lg-4">
+          <a href="resume1.html" class="text-decoration-none">
+            <div class="card person-card text-center p-4 h-100">
+              <img src="img/person1.svg" class="rounded-circle mx-auto mb-3" alt="Photo of Person 1">
+              <h2 class="h4 text-dark mb-1">Person 1 Name</h2>
+              <p class="text-muted mb-3">Junior Web Developer</p>
+              <span class="btn btn-primary">View resume</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="col-sm-8 col-md-5 col-lg-4">
+          <a href="resume2.html" class="text-decoration-none">
+            <div class="card person-card text-center p-4 h-100">
+              <img src="img/person2.svg" class="rounded-circle mx-auto mb-3" alt="Photo of Person 2">
+              <h2 class="h4 text-dark mb-1">Person 2 Name</h2>
+              <p class="text-muted mb-3">UI / UX Designer</p>
+              <span class="btn btn-primary">View resume</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <footer class="py-4 text-center">
+    42 Discovery Piscine – Rush
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

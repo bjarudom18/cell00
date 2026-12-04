@@ -1,0 +1,175 @@
+/* Shared styles for the home page and both resume pages */
+
+:root {
+  --accent: #4f46e5;
+  --accent-soft: #eef2ff;
+  --ink: #1f2937;
+  --muted: #6b7280;
+}
+
+html {
+  /* Keeps section titles from hiding under the fixed navbar when a link is clicked */
+  scroll-padding-top: 72px;
+  scroll-behavior: smooth;
+}
+
+body {
+  color: var(--ink);
+  background: #f9fafb;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* ---------- Navbar ---------- */
+.navbar-brand {
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: #fff !important;
+}
+
+/* ---------- Home page ---------- */
+.hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, #312e81 0%, #4f46e5 55%, #7c3aed 100%);
+  color: #fff;
+  padding: 96px 0 48px;
+}
+
+.hero h1 {
+  font-weight: 800;
+}
+
+.person-card {
+  border: 0;
+  border-radius: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.person-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.25);
+}
+
+.person-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+}
+
+/* ---------- Resume pages ---------- */
+section {
+  padding: 96px 0 64px;
+}
+
+.section-title {
+  font-weight: 800;
+  margin-bottom: 2rem;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 48px;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--accent);
+}
+
+#about {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(135deg, var(--accent-soft) 0%, #fff 100%);
+}
+
+.profile-photo {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  border: 6px solid #fff;
+  box-shadow: 0 1rem 2rem rgba(79, 70, 229, 0.25);
+}
+
+.job-title {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.timeline-item {
+  border-left: 3px solid var(--accent);
+  padding: 0 0 1.5rem 1.25rem;
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  top: 4px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.timeline-item .period {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.skill-label {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.progress {
+  height: 8px;
+  margin-bottom: 1rem;
+}
+
+.progress-bar {
+  background: var(--accent);
+}
+
+#contact {
+  background: #111827;
+  color: #fff;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 1.25rem;
+  border-radius: 0.75rem;
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+.contact-link:hover {
+  background: var(--accent);
+  color: #fff;
+}
+
+.contact-link i {
+  font-size: 1.4rem;
+}
+
+footer {
+  background: #0b0f19;
+  color: #9ca3af;
+  font-size: 0.9rem;
+}
