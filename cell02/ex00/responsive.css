@@ -1,0 +1,43 @@
+html, body {
+	margin: 0;
+	height: 100%;
+}
+
+table {
+	width: 100%;
+	height: 100%;
+	border-collapse: collapse;
+	table-layout: fixed;
+}
+
+td {
+	border: 1px solid black;
+	text-align: center;
+	font-size: 5vw;
+	word-wrap: break-word;
+}
+
+.first {
+	background-color: lightblue;
+}
+
+.second {
+	background-color: lightgreen;
+}
+
+/* On narrow screens, stack the two cells on top of each other */
+@media (max-width: 600px) {
+	tr {
+		display: flex;
+		flex-direction: column;
+		height: 100%;
+	}
+
+	td {
+		flex: 1;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		font-size: 8vw;
+	}
+}

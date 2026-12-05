@@ -1,0 +1,95 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: Arial, Helvetica, sans-serif;
+	background: #f4f1ec;
+	color: #333;
+}
+
+/* ----- Top menu bar ----- */
+.menu {
+	background: linear-gradient(90deg, #7b1e3a, #b0275a);
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.menu ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+
+.menu > ul {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+
+.menu li {
+	position: relative;
+}
+
+.menu a {
+	display: block;
+	padding: 16px 24px;
+	color: white;
+	text-decoration: none;
+	font-weight: bold;
+	transition: background 0.2s;
+}
+
+.menu > ul > li > a:hover {
+	background: rgba(255, 255, 255, 0.15);
+}
+
+/* ----- Drop-down part (the "filling" of the sandwich) ----- */
+.submenu {
+	position: absolute;
+	top: 100%;
+	left: 0;
+	min-width: 200px;
+	background: white;
+	border-radius: 0 0 10px 10px;
+	box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+	overflow: hidden;
+
+	/* Hidden until the parent is hovered */
+	opacity: 0;
+	visibility: hidden;
+	transform: translateY(-10px);
+	transition: opacity 0.25s, transform 0.25s, visibility 0.25s;
+	z-index: 10;
+}
+
+.dropdown:hover .submenu {
+	opacity: 1;
+	visibility: visible;
+	transform: translateY(0);
+}
+
+.submenu a {
+	color: #7b1e3a;
+	font-weight: normal;
+	border-bottom: 1px solid #f0e0e5;
+}
+
+.submenu li:last-child a {
+	border-bottom: none;
+}
+
+.submenu a:hover {
+	background: #fbe9ef;
+	padding-left: 32px;
+}
+
+/* ----- Page content ----- */
+main {
+	text-align: center;
+	padding: 80px 20px;
+}
+
+h1 {
+	color: #7b1e3a;
+}
